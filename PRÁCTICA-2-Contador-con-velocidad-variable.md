@@ -4,7 +4,17 @@ Se implementó un sistema que decrementa un contador cada cierto tiempo. En dón
 El objetivo de esta práctica fue poner en práctica nuestros conocimientos en el manejo de un contador que va decrementando y como parte principal el familiarizarnos con el uso y programación de "delays" para generar retrasos en el programa.
 # MATERIALES
 1. Protoboard
-
+![](https://github.com/A01733377/Practica2_LaboratorioMicrocontroladores/blob/master/protoboard.jpg)
+2. PIC18F4550
+![](https://github.com/A01733377/Practica2_LaboratorioMicrocontroladores/blob/master/PIC18.jpg)
+3. 2 push buttom
+![](https://github.com/A01733377/Practica2_LaboratorioMicrocontroladores/blob/master/push.jpg)
+4. Display de 7 segmentos
+![](https://github.com/A01733377/Practica2_LaboratorioMicrocontroladores/blob/master/display.jpg)
+5. Resistencia de 1k
+![](https://github.com/A01733377/Practica2_LaboratorioMicrocontroladores/blob/master/resistencia.jpg)
+6. LEDS
+![](https://github.com/A01733377/Practica2_LaboratorioMicrocontroladores/blob/master/leds.jpg)
 # DESARROLLO
 # PREGUNTAS Y RESULTADOS
 # VIDEO DEL PROTOTIPO
