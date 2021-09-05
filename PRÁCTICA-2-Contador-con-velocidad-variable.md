@@ -17,4 +17,7 @@ El objetivo de esta práctica fue poner en práctica nuestros conocimientos en e
 ![](https://github.com/A01733377/Practica2_LaboratorioMicrocontroladores/blob/master/leds.jpg)
 # DESARROLLO
 # PREGUNTAS Y RESULTADOS
+1. ¿Generaste los retrasos de forma individual? ¿Qu ́e har ́ıas si tuvieras que hacer 100 diferentes retrasos?
+R= Para 
+2.  Menciona algún otro problema presentado y la forma de solucionarlo
 # VIDEO DEL PROTOTIPO
