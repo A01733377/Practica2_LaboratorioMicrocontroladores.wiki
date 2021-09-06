@@ -24,12 +24,11 @@ El objetivo de esta práctica fue poner en práctica nuestros conocimientos en e
 6. En esta parte se toma la decisión así como se ve cada caso de las 5 velocidades diferentes. 
 7. En esta parte se configuraron las 5 velocidades, como se ve en la imagen el primer delay (delay_1DS) nos ayudo bastante esta parte se realizo a base de prueba y error viendo los ciclos de cada instrucción.
 8. Por último configuramos los leds para mostrar la velocidad en la que nos encontrábamos. 
-
-
 # PREGUNTAS Y RESULTADOS
 1. ¿Generaste los retrasos de forma individual? ¿Qué harías si tuvieras que hacer 100 diferentes retrasos?
 R= Para la práctica se generaron los retrasos de forma individual, esto tomando en relación el reloj del micro, además de tener en consideración que cada retraso es .1s, entonces tomando eso como referencia podemos decir que si queremos 100 diferentes retrasos entonces esto tardarían 10s en ejecutarse.
 2.  Menciona algún otro problema presentado y la forma de solucionarlo
 R= Otro problema estuvo relacionado a los LEDS, debido a que no podíamos hacer que se estuvieran prendiendo y apagando constantemente, eso lo solucionamos a través de una variable que nos permitió realizar esa acción de mandarlo a 1 y 0.
 # VIDEO DEL PROTOTIPO
-En el siguiente video se muestra la demostración de forma física: https://youtu.be/sp4AyS5bKCw
+En el siguiente video se muestra la demostración de forma física: 
+https://youtu.be/sp4AyS5bKCw
