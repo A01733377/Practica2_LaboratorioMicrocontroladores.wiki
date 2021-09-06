@@ -23,9 +23,12 @@ El objetivo de esta práctica fue poner en práctica nuestros conocimientos en e
 ![](https://github.com/A01733377/Practica2_LaboratorioMicrocontroladores/blob/master/Saved%20Pictures/3.jpg)
 4. En esta parte realizamos todos los casos posibles del 1 al 9, en cada caso se movió el numero al acumulador así como se resto en la entrada. 
 ![](https://github.com/A01733377/Practica2_LaboratorioMicrocontroladores/blob/master/Saved%20Pictures/4.jpg)
-5. En la siguiente parte se decrementa el contador en cualquier caso y se muestra el numero deseado en el display, igualmente el default en nuestro caso se muestra una "n"
-6. En esta parte se toma la decisión así como se ve cada caso de las 5 velocidades diferentes. 
+5. En la siguiente parte se decrementa el contador en cualquier caso y se muestra el numero deseado en el display, igualmente el default en nuestro caso se muestra una "n".
+![](https://github.com/A01733377/Practica2_LaboratorioMicrocontroladores/blob/master/5.jpeg)
+6. En esta parte se toma la decisión así como se ve cada caso de las 5 velocidades diferentes.
+![](https://github.com/A01733377/Practica2_LaboratorioMicrocontroladores/blob/master/6.jpeg) 
 7. En esta parte se configuraron las 5 velocidades, como se ve en la imagen el primer delay (delay_1DS) nos ayudo bastante esta parte se realizo a base de prueba y error viendo los ciclos de cada instrucción.
+![](https://github.com/A01733377/Practica2_LaboratorioMicrocontroladores/blob/master/7.jpeg)
 8. Por último configuramos los leds para mostrar la velocidad en la que nos encontrábamos.
 ![](https://github.com/A01733377/Practica2_LaboratorioMicrocontroladores/blob/master/Saved%20Pictures/8.jpg)
 9. En la siguiente imagen se ve la simulación realizada en Proteus para corroborar que nuestro programa hacia lo que le habíamos indicado, se puede observar los dos push buttoms, los 5 leds y el número 5 mostrado en el display.
