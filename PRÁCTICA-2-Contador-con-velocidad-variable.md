@@ -21,7 +21,7 @@ El objetivo de esta práctica fue poner en práctica nuestros conocimientos en e
 ![](https://github.com/A01733377/Practica2_LaboratorioMicrocontroladores/blob/master/Saved%20Pictures/2.jpg)
 3. Después se inicializaron las siguientes variables. 
 ![](https://github.com/A01733377/Practica2_LaboratorioMicrocontroladores/blob/master/Saved%20Pictures/3.jpg)
-4. En esta parte realizamos todos los casos posibles del 1 al 9, en cada caso se movió el numero al acumulador así como se resto en la entrada. 
+4. En esta parte realizamos todos los casos posibles del 0 al 9, en cada caso se movió el numero al acumulador así como se resto en la entrada. 
 ![](https://github.com/A01733377/Practica2_LaboratorioMicrocontroladores/blob/master/Saved%20Pictures/4.jpg)
 5. En la siguiente parte se decrementa el contador en cualquier caso y se muestra el numero deseado en el display, igualmente el default en nuestro caso se muestra una "n".
 ![](https://github.com/A01733377/Practica2_LaboratorioMicrocontroladores/blob/master/5.jpeg)
