@@ -32,3 +32,4 @@ R= Para la práctica se generaron los retrasos de forma individual, esto tomando
 2.  Menciona algún otro problema presentado y la forma de solucionarlo
 R= Otro problema estuvo relacionado a los LEDS, debido a que no podíamos hacer que se estuvieran prendiendo y apagando constantemente, eso lo solucionamos a través de una variable que nos permitió realizar esa acción de mandarlo a 1 y 0.
 # VIDEO DEL PROTOTIPO
+En el siguiente video se muestra la demostración de forma física: https://youtu.be/sp4AyS5bKCw
