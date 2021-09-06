@@ -24,7 +24,7 @@ El objetivo de esta práctica fue poner en práctica nuestros conocimientos en e
 6. En esta parte se toma la decisión así como se ve cada caso de las 5 velocidades diferentes. 
 7. En esta parte se configuraron las 5 velocidades, como se ve en la imagen el primer delay (delay_1DS) nos ayudo bastante esta parte se realizo a base de prueba y error viendo los ciclos de cada instrucción.
 8. Por último configuramos los leds para mostrar la velocidad en la que nos encontrábamos.
-https://github.com/A01733377/Practica2_LaboratorioMicrocontroladores/blob/master/8.jpg 
+
 9. En la siguiente imagen se ve la simulación realizada en Proteus para corroborar que nuestro programa hacia lo que le habíamos indicado. 
 # PREGUNTAS Y RESULTADOS
 1. ¿Generaste los retrasos de forma individual? ¿Qué harías si tuvieras que hacer 100 diferentes retrasos?
