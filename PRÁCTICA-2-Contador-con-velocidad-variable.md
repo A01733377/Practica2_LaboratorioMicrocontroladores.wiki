@@ -19,7 +19,9 @@ El objetivo de esta práctica fue poner en práctica nuestros conocimientos en e
 1. Lo primero que hicimos fue analizar el problema y enfocarnos en las velocidades ya que lo demás ya lo teníamos hecho por la practica pasada.
 2. Declaramos al Puerto B como entrada y a los Puertos A y D como salida, el Puerto A va a los leds pues los utilizaremos para poder ver en que velocidad nos encontramos, y el Puerto D va al display donde se visualizara el contador. 
 3. Después se inicializaron las siguientes variables. 
-
+4. En esta parte realizamos todos los casos posibles del 1 al 9, en cada caso se movió el numero al acumulador así como se resto en la entrada. 
+5. En la siguiente parte se decrementa el contador en cualquier caso y se muestra el numero deseado en el display, igualmente se comento en el código para tenerlo mas claro.
+6. 
 
 # PREGUNTAS Y RESULTADOS
 1. ¿Generaste los retrasos de forma individual? ¿Qu ́e har ́ıas si tuvieras que hacer 100 diferentes retrasos?
