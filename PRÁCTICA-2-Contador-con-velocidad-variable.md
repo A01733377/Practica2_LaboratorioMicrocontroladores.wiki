@@ -17,7 +17,7 @@ El objetivo de esta práctica fue poner en práctica nuestros conocimientos en e
 ![](https://github.com/A01733377/Practica2_LaboratorioMicrocontroladores/blob/master/leds.jpg)
 # DESARROLLO
 1. Lo primero que hicimos fue analizar el problema y enfocarnos en las velocidades ya que lo demás ya lo teníamos hecho por la practica pasada.
-2. 
+2. Declaramos al Puerto B como entrada y a los Puertos A y D como salida  
 # PREGUNTAS Y RESULTADOS
 1. ¿Generaste los retrasos de forma individual? ¿Qu ́e har ́ıas si tuvieras que hacer 100 diferentes retrasos?
 R= Para 
