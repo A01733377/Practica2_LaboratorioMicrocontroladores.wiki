@@ -29,6 +29,7 @@ El objetivo de esta práctica fue poner en práctica nuestros conocimientos en e
 8. Por último configuramos los leds para mostrar la velocidad en la que nos encontrábamos.
 ![](https://github.com/A01733377/Practica2_LaboratorioMicrocontroladores/blob/master/Saved%20Pictures/8.jpg)
 9. En la siguiente imagen se ve la simulación realizada en Proteus para corroborar que nuestro programa hacia lo que le habíamos indicado. 
+![](https://github.com/A01733377/Practica2_LaboratorioMicrocontroladores/blob/master/Saved%20Pictures/9.jpg)
 # PREGUNTAS Y RESULTADOS
 1. ¿Generaste los retrasos de forma individual? ¿Qué harías si tuvieras que hacer 100 diferentes retrasos?
 R= Para la práctica se generaron los retrasos de forma individual, esto tomando en relación el reloj del micro, además de tener en consideración que cada retraso es .1s, entonces tomando eso como referencia podemos decir que si queremos 100 diferentes retrasos entonces esto tardarían 10s en ejecutarse.
