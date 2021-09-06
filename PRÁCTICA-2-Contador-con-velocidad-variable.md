@@ -26,7 +26,8 @@ El objetivo de esta práctica fue poner en práctica nuestros conocimientos en e
 
 
 # PREGUNTAS Y RESULTADOS
-1. ¿Generaste los retrasos de forma individual? ¿Qu ́e har ́ıas si tuvieras que hacer 100 diferentes retrasos?
-R= Para 
+1. ¿Generaste los retrasos de forma individual? ¿Qué harías si tuvieras que hacer 100 diferentes retrasos?
+R= Para la práctica se generaron los retrasos de forma individual, esto tomando en relación el reloj del micro, además de tener en consideración que cada retraso es .1s, entonces tomando eso como referencia podemos decir que si queremos 100 diferentes retrasos entonces esto tardarían 10s en ejecutarse.
 2.  Menciona algún otro problema presentado y la forma de solucionarlo
+R= Otro problema estuvo relacionado a los LEDS, debido a que no podíamos hacer que se estuvieran prendiendo y apagando constantemente, eso lo solucionamos a través de una variable que nos permitió realizar esa acción de mandarlo a 1 y 0.
 # VIDEO DEL PROTOTIPO
